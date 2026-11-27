@@ -1,0 +1,20 @@
+{
+  "name": "emissor-nfse-nacional",
+  "version": "1.0.0",
+  "description": "Emissor NFS-e Padrão Nacional - Conexão Direta API Governo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "cors": "^2.8.5",
+    "node-forge": "^1.3.1",
+    "xml-crypto": "^6.0.0",
+    "axios": "^1.7.9"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
